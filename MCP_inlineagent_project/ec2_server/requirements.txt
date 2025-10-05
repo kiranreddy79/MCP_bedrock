@@ -1,0 +1,8 @@
+# EC2 Server Requirements
+flask>=3.0.0
+python-dotenv>=1.0.0
+boto3>=1.34.0
+botocore>=1.34.0
+mcp>=1.0.0
+structlog>=24.1.0
+gunicorn>=21.2.0
